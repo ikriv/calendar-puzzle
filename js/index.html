@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendar Puzzle</title>
+<style>
+    body { margin: 0; padding: 16px; font: 18px system-ui, sans-serif; color: #3b2a1a; background: #fff; }
+    main { max-width: min(640px, calc(100vh - 150px)); min-width: min(300px, 100%); margin: 0 auto; }
+    .bar { display: flex; justify-content: center; align-items: center; gap: 12px; margin: 8px 0; }
+    select, button { font: inherit; padding: 6px 12px; }
+    button { min-width: 56px; cursor: pointer; }
+    #status { min-width: 9em; text-align: center; }
+    svg { display: block; width: 100%; height: auto; }
+</style>
+</head>
+<body>
+<main>
+    <div class="bar">
+        <select id="month" aria-label="Month"></select>
+        <select id="day" aria-label="Day"></select>
+    </div>
+    <svg viewBox="0 0 812 796" role="img" aria-label="Puzzle board with pieces">
+        <image href="../puzzle.png" width="812" height="796"/>
+        <g id="pieces"></g>
+    </svg>
+    <div class="bar">
+        <button id="left" aria-label="Previous solution">&#9664;</button>
+        <span id="status" aria-live="polite"></span>
+        <button id="right" aria-label="Next solution">&#9654;</button>
+    </div>
+</main>
+<script src="solver.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

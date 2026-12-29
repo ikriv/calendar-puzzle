@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 345" width="720" height="345" font-family="system-ui, 'Segoe UI', Arial, sans-serif" font-size="13" fill="#555">
+<title>Number of solutions per date, in buckets of 5, with a log-normal curve</title>
+<rect width="720" height="345" fill="#fff"/>
+<path d="M52 206.7H700" stroke="#e7e7e7"/>
+<path d="M52 123.3H700" stroke="#e7e7e7"/>
+<path d="M52 40H700" stroke="#e7e7e7"/>
+<text x="44" y="294" text-anchor="end">0</text>
+<text x="44" y="210.7" text-anchor="end">10</text>
+<text x="44" y="127.3" text-anchor="end">20</text>
+<text x="44" y="44" text-anchor="end">30</text>
+<path d="M67.7 290V276.3q0 -3 3 -3H77.5q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M82.5 290V268q0 -3 3 -3H92.2q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M97.2 290V234.7q0 -3 3 -3H106.9q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M111.9 290V159.7q0 -3 3 -3H121.6q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M126.6 290V93q0 -3 3 -3H136.4q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M141.4 290V151.3q0 -3 3 -3H151.1q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M156.1 290V126.3q0 -3 3 -3H165.8q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M170.8 290V93q0 -3 3 -3H180.5q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M185.5 290V51.3q0 -3 3 -3H195.3q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M200.3 290V101.3q0 -3 3 -3H210.0q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M215.0 290V118q0 -3 3 -3H224.7q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M229.7 290V134.7q0 -3 3 -3H239.5q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M244.5 290V143q0 -3 3 -3H254.2q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M259.2 290V143q0 -3 3 -3H268.9q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M273.9 290V134.7q0 -3 3 -3H283.6q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M288.6 290V168q0 -3 3 -3H298.4q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M303.4 290V134.7q0 -3 3 -3H313.1q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M318.1 290V234.7q0 -3 3 -3H327.8q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M332.8 290V251.3q0 -3 3 -3H342.5q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M347.5 290V201.3q0 -3 3 -3H357.3q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M362.3 290V218q0 -3 3 -3H372.0q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M377.0 290V268q0 -3 3 -3H386.7q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M391.7 290V243q0 -3 3 -3H401.5q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M406.5 290V276.3q0 -3 3 -3H416.2q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M421.2 290V251.3q0 -3 3 -3H430.9q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M435.9 290V268q0 -3 3 -3H445.6q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M465.4 290V284.7q0 -3 3 -3H475.1q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M480.1 290V276.3q0 -3 3 -3H489.8q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M494.8 290V276.3q0 -3 3 -3H504.5q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M509.5 290V284.7q0 -3 3 -3H519.3q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M524.3 290V259.7q0 -3 3 -3H534.0q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M553.7 290V276.3q0 -3 3 -3H563.5q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M568.5 290V276.3q0 -3 3 -3H578.2q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M583.2 290V284.7q0 -3 3 -3H592.9q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M597.9 290V268q0 -3 3 -3H607.6q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M612.6 290V284.7q0 -3 3 -3H622.4q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M627.4 290V284.7q0 -3 3 -3H637.1q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M686.3 290V284.7q0 -3 3 -3H696.0q3 0 3 3V290Z" fill="#257de0"/>
+<path d="M52 290H700" stroke="#c2c2c2"/>
+<path d="M57.9 290L63.8 289.9L69.7 289.2L75.6 286.4L81.5 279.7L87.3 268.5L93.2 253L99.1 234L105 213L110.9 191.2L116.8 169.8L122.7 149.6L128.6 131.3L134.5 115.4L140.4 102L146.3 91.1L152.1 82.8L158 76.8L163.9 73L169.8 71.1L175.7 71L181.6 72.3L187.5 74.9L193.4 78.5L199.3 83.1L205.2 88.3L211.1 94.1L216.9 100.3L222.8 106.8L228.7 113.4L234.6 120.3L240.5 127.1L246.4 133.9L252.3 140.7L258.2 147.4L264.1 153.9L270 160.3L275.9 166.4L281.7 172.4L287.6 178.2L293.5 183.8L299.4 189.1L305.3 194.2L311.2 199.1L317.1 203.8L323 208.3L328.9 212.5L334.8 216.6L340.7 220.4L346.5 224.1L352.4 227.6L358.3 230.9L364.2 234L370.1 237L376 239.8L381.9 242.5L387.8 245L393.7 247.4L399.6 249.6L405.5 251.8L411.3 253.8L417.2 255.7L423.1 257.5L429 259.2L434.9 260.9L440.8 262.4L446.7 263.8L452.6 265.2L458.5 266.5L464.4 267.7L470.3 268.9L476.1 270L482 271L487.9 272L493.8 272.9L499.7 273.8L505.6 274.6L511.5 275.4L517.4 276.1L523.3 276.8L529.2 277.5L535.1 278.1L540.9 278.7L546.8 279.3L552.7 279.8L558.6 280.3L564.5 280.8L570.4 281.3L576.3 281.7L582.2 282.1L588.1 282.5L594 282.8L599.9 283.2L605.7 283.5L611.6 283.8L617.5 284.1L623.4 284.4L629.3 284.7L635.2 284.9L641.1 285.2L647 285.4L652.9 285.6L658.8 285.8L664.7 286L670.5 286.2L676.4 286.4L682.3 286.5L688.2 286.7L694.1 286.8L700 287" fill="none" stroke="#f47230" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="52" y="309" text-anchor="middle">0</text>
+<text x="110.9" y="309" text-anchor="middle">20</text>
+<text x="169.8" y="309" text-anchor="middle">40</text>
+<text x="228.7" y="309" text-anchor="middle">60</text>
+<text x="287.6" y="309" text-anchor="middle">80</text>
+<text x="346.5" y="309" text-anchor="middle">100</text>
+<text x="405.5" y="309" text-anchor="middle">120</text>
+<text x="464.4" y="309" text-anchor="middle">140</text>
+<text x="523.3" y="309" text-anchor="middle">160</text>
+<text x="582.2" y="309" text-anchor="middle">180</text>
+<text x="641.1" y="309" text-anchor="middle">200</text>
+<text x="700" y="309" text-anchor="middle">220</text>
+<text x="376" y="333" text-anchor="middle">Number of solutions</text>
+<text x="0" y="0" transform="translate(16 165) rotate(-90)" text-anchor="middle">Number of dates</text>
+<text x="56" y="181.7" >Oct 6: 7</text>
+<path d="M74.1 187.7V270.3" stroke="#999"/>
+<text x="700" y="271.7" text-anchor="end">Jan 25: 216</text>
+<rect x="490" y="14" width="12" height="12" rx="2" fill="#257de0"/>
+<text x="508" y="25" >Dates</text>
+<path d="M566 20h20" stroke="#f47230" stroke-width="2.5"/>
+<text x="592" y="25" >Log-normal curve</text>
+</svg>

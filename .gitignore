@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Tests
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Editor settings
+.vscode/

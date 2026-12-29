@@ -45,7 +45,7 @@ The shape is close to the *log-normal* distribution: the one you get when the lo
 
 I wrote the first one by hand, but it ran forever. I asked Claude for ideas, and it found two problems:
 
-- **Off by one bug: pieces could never touch the bottom or right edge** so, there was no solution to find.
+- **Off by one bug: pieces could never touch the bottom or right edge**, so there was no solution to find.
 - **The search didn't stop at dead ends.** If nothing fit the first empty square, it moved on to the next one, although the first one could never be filled.
 
 With these fixed, it worked. Then I asked Claude what it would have done differently, and the second solver is the answer.

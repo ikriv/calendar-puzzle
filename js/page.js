@@ -1,4 +1,4 @@
-// Where the 7x7 grid sits inside puzzle.png, in image pixels.
+// Where the 7x7 grid sits inside puzzle.webp, in image pixels.
 const GRID_LEFT = 85.5, GRID_TOP = 77.5, CELL = 93.1;
 
 // One color per piece, in the order of PIECES in solver.js.
